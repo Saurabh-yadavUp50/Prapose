@@ -1,0 +1,77 @@
+*{
+    margin:0px;
+   padding:0px;
+}
+#container{
+    height: 600px;
+    width: 100%;
+    background-color: pink;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.love{
+    height: 500px;
+    width: 400px;
+    background-color: #fc7088;
+    border-radius: 10px;
+}
+
+.sticker{
+    margin-top: 20px;
+    margin-left: 50px;
+}
+.sticker img{
+    height: 250px;
+}
+
+.love h1{
+    margin-top: 20px;
+    margin-left:100px;
+
+}
+.love p{
+    margin-top: 20px;
+    margin-left: 130px;
+    font: 600;
+}
+
+.button{
+    margin-top: 30px;
+    margin-left:20px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+}
+.button button{
+    height: 70px;
+    width: 70px;
+    border-radius:50%;
+    cursor: pointer;
+    color: white;
+    background-color: rgb(243, 88, 71);
+    border: none;
+    
+}
+.nobtn{
+    position:relative;
+    cursor: pointer;
+}
+
+@media (max-width:600px){
+
+    #container{
+    height: 800px;
+    width: 100%;
+}
+.love{
+    height: 500px;
+    width:350px;
+    background-color: #fc7088;
+    border-radius: 10px;
+}
+
+
+}
